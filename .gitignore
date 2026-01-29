@@ -4,3 +4,5 @@
 /.env
 /.vscode
 /node_modules
+/nemo_postman_collection.json
+
